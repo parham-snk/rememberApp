@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="850" viewBox="0 0 760 850" role="img" aria-labelledby="title description">
+  <title id="title">Remember task detail wireframe</title>
+  <desc id="description">A mobile task detail screen with a title, due date, reminder, recurrence, list, completion history, and archive and delete actions.</desc>
+  <rect width="760" height="850" fill="#f3f5f2"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#17231c">Remember · task detail</text>
+  <text x="54" y="87" font-family="Arial, sans-serif" font-size="15" fill="#5c6b61">Recurring task state and schedule controls</text>
+  <g transform="translate(200 118)" font-family="Arial, sans-serif">
+    <rect width="360" height="700" rx="34" fill="#fff" stroke="#a9b5ac" stroke-width="2"/>
+    <rect x="127" y="13" width="106" height="8" rx="4" fill="#d9dfda"/>
+    <text x="26" y="64" font-size="15" fill="#64736a">‹ Back</text>
+    <text x="270" y="64" font-size="15" fill="#64736a">More</text>
+    <circle cx="48" cy="113" r="13" fill="#fff" stroke="#829187" stroke-width="2"/>
+    <text x="75" y="119" font-size="21" font-weight="700" fill="#17231c">Water the plants</text>
+    <text x="75" y="143" font-size="13" fill="#64736a">A recurring task · next occurrence</text>
+
+    <text x="26" y="194" font-size="12" font-weight="700" fill="#64736a">DUE</text>
+    <rect x="20" y="207" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <text x="39" y="239" font-size="15" fill="#17231c">Every Monday · 8:00 AM</text>
+    <text x="311" y="239" font-size="16" fill="#64736a">›</text>
+    <text x="26" y="291" font-size="12" font-weight="700" fill="#64736a">REMINDER</text>
+    <rect x="20" y="304" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <text x="39" y="336" font-size="15" fill="#17231c">At time of task</text>
+    <text x="311" y="336" font-size="16" fill="#64736a">›</text>
+    <text x="26" y="388" font-size="12" font-weight="700" fill="#64736a">LIST</text>
+    <rect x="20" y="401" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <text x="39" y="433" font-size="15" fill="#17231c">Home</text>
+    <text x="311" y="433" font-size="16" fill="#64736a">›</text>
+    <text x="26" y="485" font-size="12" font-weight="700" fill="#64736a">RECENTLY COMPLETED</text>
+    <rect x="20" y="498" width="320" height="74" rx="10" fill="#f7f9f7" stroke="#e0e6e1"/>
+    <text x="39" y="527" font-size="14" fill="#405a48">✓  Monday, May 11</text>
+    <text x="39" y="551" font-size="14" fill="#405a48">✓  Monday, May 4</text>
+    <rect x="20" y="596" width="320" height="48" rx="11" fill="#356448"/>
+    <text x="134" y="626" font-size="15" font-weight="700" fill="#fff">Complete this occurrence</text>
+    <text x="28" y="676" font-size="12" fill="#64736a">Completing schedules the next Monday.</text>
+  </g>
+</svg>

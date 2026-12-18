@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850" role="img" aria-labelledby="title description">
+  <title id="title">Remember mobile wireframes: Today and quick add</title>
+  <desc id="description">Two low-fidelity mobile screens. The Today screen shows overdue and today's tasks, a floating add button, and four tabs. The second screen shows a quick-add form with title, list, due date, reminder, and save actions.</desc>
+  <rect width="1000" height="850" fill="#f3f5f2"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#17231c">Remember · core screens</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#5c6b61">Low-fidelity mobile wireframe · structure and interaction intent</text>
+
+  <g transform="translate(78 125)" font-family="Arial, sans-serif">
+    <rect width="360" height="660" rx="34" fill="#fff" stroke="#a9b5ac" stroke-width="2"/>
+    <rect x="127" y="13" width="106" height="8" rx="4" fill="#d9dfda"/>
+    <text x="26" y="65" font-size="13" fill="#64736a">MONDAY, MAY 18</text>
+    <text x="26" y="101" font-size="29" font-weight="700" fill="#17231c">Today</text>
+    <circle cx="317" cy="88" r="20" fill="#edf2ed"/>
+    <text x="310" y="94" font-size="18" fill="#405a48">⌕</text>
+
+    <text x="26" y="151" font-size="13" font-weight="700" fill="#9a4f3e">OVERDUE · 1</text>
+    <rect x="20" y="166" width="320" height="68" rx="12" fill="#fff8f5" stroke="#ead7d0"/>
+    <circle cx="46" cy="200" r="11" fill="#fff" stroke="#a65c49" stroke-width="2"/>
+    <text x="68" y="196" font-size="16" fill="#17231c">Send the renewal form</text>
+    <text x="68" y="216" font-size="12" fill="#9a4f3e">Yesterday · Personal</text>
+
+    <text x="26" y="272" font-size="13" font-weight="700" fill="#64736a">DUE TODAY · 2</text>
+    <rect x="20" y="286" width="320" height="68" rx="12" fill="#fff" stroke="#e0e6e1"/>
+    <circle cx="46" cy="320" r="11" fill="#fff" stroke="#829187" stroke-width="2"/>
+    <text x="68" y="316" font-size="16" fill="#17231c">Pick up prescription</text>
+    <text x="68" y="336" font-size="12" fill="#64736a">9:30 AM · Home</text>
+    <rect x="20" y="362" width="320" height="68" rx="12" fill="#fff" stroke="#e0e6e1"/>
+    <circle cx="46" cy="396" r="11" fill="#fff" stroke="#829187" stroke-width="2"/>
+    <text x="68" y="392" font-size="16" fill="#17231c">Review project notes</text>
+    <text x="68" y="412" font-size="12" fill="#64736a">Work · High priority</text>
+
+    <circle cx="298" cy="489" r="27" fill="#356448"/>
+    <text x="290" y="498" font-size="29" fill="#fff">+</text>
+    <rect x="0" y="578" width="360" height="81" rx="0" fill="#fbfcfb"/>
+    <line x1="0" y1="578" x2="360" y2="578" stroke="#e0e6e1"/>
+    <text x="30" y="612" font-size="12" fill="#356448">●</text>
+    <text x="18" y="638" font-size="11" fill="#356448">Today</text>
+    <text x="112" y="612" font-size="17" fill="#77847b">▦</text>
+    <text x="96" y="638" font-size="11" fill="#64736a">Upcoming</text>
+    <text x="211" y="612" font-size="17" fill="#77847b">☷</text>
+    <text x="201" y="638" font-size="11" fill="#64736a">Lists</text>
+    <text x="303" y="612" font-size="17" fill="#77847b">⚙</text>
+    <text x="285" y="638" font-size="11" fill="#64736a">Settings</text>
+  </g>
+
+  <g transform="translate(555 125)" font-family="Arial, sans-serif">
+    <rect width="360" height="660" rx="34" fill="#fff" stroke="#a9b5ac" stroke-width="2"/>
+    <rect x="127" y="13" width="106" height="8" rx="4" fill="#d9dfda"/>
+    <text x="26" y="63" font-size="15" fill="#64736a">Cancel</text>
+    <text x="123" y="64" font-size="18" font-weight="700" fill="#17231c">New task</text>
+    <text x="26" y="112" font-size="13" font-weight="700" fill="#64736a">TASK TITLE</text>
+    <rect x="20" y="126" width="320" height="58" rx="10" fill="#fff" stroke="#b8c5bb" stroke-width="2"/>
+    <text x="37" y="161" font-size="16" fill="#89958d">What do you need to do?</text>
+    <text x="26" y="223" font-size="13" font-weight="700" fill="#64736a">LIST</text>
+    <rect x="20" y="237" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <circle cx="40" cy="263" r="6" fill="#8ca38e"/>
+    <text x="57" y="269" font-size="15" fill="#17231c">Inbox</text>
+    <text x="311" y="269" font-size="16" fill="#64736a">›</text>
+    <text x="26" y="326" font-size="13" font-weight="700" fill="#64736a">WHEN</text>
+    <rect x="20" y="340" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <text x="39" y="372" font-size="15" fill="#17231c">＋  Add date and time</text>
+    <text x="26" y="429" font-size="13" font-weight="700" fill="#64736a">REMINDER</text>
+    <rect x="20" y="443" width="320" height="52" rx="10" fill="#fff" stroke="#e0e6e1"/>
+    <text x="39" y="475" font-size="15" fill="#64736a">◷  No reminder</text>
+    <text x="311" y="475" font-size="16" fill="#64736a">›</text>
+    <rect x="20" y="534" width="320" height="54" rx="12" fill="#356448"/>
+    <text x="159" y="568" font-size="16" font-weight="700" fill="#fff">Save task</text>
+    <text x="55" y="619" font-size="12" fill="#64736a">Title is required; details can be added later.</text>
+  </g>
+</svg>
